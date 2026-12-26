@@ -14,6 +14,7 @@ from pypdf import PdfReader, PdfWriter
 import gdown
 
 st.set_page_config(
+    st.set_option("client.toolbarMode", "minimal")
     page_title="Intelligent PDF Merger",
     page_icon="📚",
     layout="wide"
