@@ -1,5 +1,4 @@
 #%%writefile /kaggle/working/app.py
-
 import streamlit as st
 import pandas as pd
 import hashlib
@@ -14,11 +13,12 @@ from pypdf import PdfReader, PdfWriter
 import gdown
 
 st.set_page_config(
-    st.set_option("client.toolbarMode", "minimal")
     page_title="Intelligent PDF Merger",
     page_icon="📚",
     layout="wide"
 )
+
+st.set_option("client.toolbarMode", "minimal")
 
 st.title("📚 Intelligent PDF Merger")
 st.caption("Upload or import PDFs, detect duplicates, merge and optionally compress.")
